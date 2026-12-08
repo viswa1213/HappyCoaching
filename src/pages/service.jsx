@@ -19,7 +19,7 @@ function Service() {
         <div className="flex flex-col lg:flex-row justify-around items-center gap-10 p-6 md:p-12 lg:p-30">
           <div className="w-full lg:w-130 flex flex-col gap-5 items-start justify-center">
             <div className="text-[#4A556C] opacity-50">
-              I can help you in these patricular areas.
+              I can help you in these particular areas.
             </div>
             <div className="text-3xl md:text-4xl lg:text-[50px] text-[#333461] font-bold">
               I help people to discover their true potential

@@ -10,7 +10,7 @@ import consultant from "../assets/consultant.png";
 import group from "../assets/group.png";
 import style2 from "../assets/style2.png";
 import person1 from "../assets/person1.png";
-import stars from "../assets/stars.png";
+import stars from "../assets/Stars.png";
 import person2 from "../assets/person2.png";
 import person3 from "../assets/person3.png";
 import Stars2 from "../assets/Stars2.png";
